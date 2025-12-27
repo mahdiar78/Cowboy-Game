@@ -1,0 +1,8 @@
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/.utmp/RelWithDebInfo/3q1w2h1v/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,12 @@
+# ninja log v5
+4	272	1766384814371672400	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	38a39827b4e4be7f
+273	476	1766384814555177367	/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3q1w2h1v/obj/armeabi-v7a/libswappywrapper.so	8fd8ace926b4bf34
+3	1389	1766384815483428930	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	1c00459818f7c8e6
+2	1401	1766384815487095911	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	35ccee198c27fe65
+3	1482	1766384815577074236	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	3dba16b231804ede
+1	1485	1766384815581537848	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	b20ee703bf4f299c
+1	1523	1766384815618051832	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	383a2082299bbb58
+3	1581	1766384815676784790	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	1711ff595f401d4e
+2	1749	1766384815843965400	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	27ebbcdee549762a
+0	1912	1766384816006330063	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	1242e56aa91c9622
+1912	2055	1766384816151323406	/Users/m.sh/Desktop/programming/unity/Labyrinth Game/Labyrinth Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3q1w2h1v/obj/armeabi-v7a/libgame.so	e34fdc8196bcfcaf
